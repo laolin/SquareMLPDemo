@@ -11,11 +11,11 @@ class SquareMLP(nn.Module):
         super(SquareMLP, self).__init__()
         self.net = nn.Sequential(
             nn.Linear(1, 128),
-            nn.ReLU(),
+            nn.SiLU(),
             nn.Linear(128, 128),
-            nn.ReLU(),
+            nn.SiLU(),
             nn.Linear(128, 64),
-            nn.ReLU(),
+            nn.SiLU(),
             nn.Linear(64, 1)
         )
     def forward(self, x):
